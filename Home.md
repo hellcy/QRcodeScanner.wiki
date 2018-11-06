@@ -15,3 +15,7 @@ Welcome to the QRcodeScanner wiki!
                 });
         </script>
     }`
+
+2. The page will be directed to the form's action URL when the form is submitted. 
+* `    <form id="code" action="/Scanner/Index" method="post"> </form>`
+* In the code above, the page will be directed to '/Scanner/Index' when the form is submitted.
